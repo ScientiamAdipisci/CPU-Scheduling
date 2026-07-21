@@ -1,0 +1,1 @@
+{"name":"cpu-scheduler-lab","version":"1.0.0","private":true,"description":"Interactive CPU scheduling simulator: FIFO, SJF, SRTF, Round Robin and MLFQ","scripts":{"start":"python3 -m http.server 8000","cli":"node cli.js"}}
